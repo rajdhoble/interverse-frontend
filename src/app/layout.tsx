@@ -21,7 +21,7 @@ import { AuthProvider } from "@/context/AuthContext";
 import Navbar from "@/components/Navbar";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import AIFaqChat from "@/components/AIFaqChat";
-import WebsiteTour from "@/components/WebsiteTour";
+
 
 export default function RootLayout({
   children,
@@ -40,7 +40,7 @@ export default function RootLayout({
               {children}
             </main>
             <AIFaqChat />
-            <WebsiteTour />
+           
           </AuthProvider>
         </ThemeProvider>
       </body>
